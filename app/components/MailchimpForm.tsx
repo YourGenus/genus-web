@@ -68,7 +68,9 @@ export default function MailchimpForm() {
             <h2 style={{ margin: 0, fontSize: 'clamp(1.4rem, 3vw, 2rem)', color: '#1f2430', marginBottom: '0.5rem' }}>
               Sign up to get early access
             </h2>
-            <p style={{ margin: '0.5rem 0 0 0', color: '#5f6a85', fontSize: '1rem' }}>Be the first to experience Genus</p>
+            <p style={{ margin: '0.5rem 0 0 0', color: '#5f6a85', fontSize: '1rem' }}>
+              Be the first to experience <span className="genus-word">Genus</span>
+            </p>
           </div>
 
           <div className="mc-field-group" style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-end' }}>

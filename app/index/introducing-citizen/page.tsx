@@ -12,6 +12,7 @@ export default function IntroducingCitizen() {
         "We introduce sustainability by design. A fully aluminium shell for strength, while PCR (Post‑Consumer Recycled) materials in the insert reinforce our commitment to responsible creation.",
         "It's designed to endure, to adapt, and to feel right — today, tomorrow, and long after trends fade.",
       <a
+          key="packaging-link"
           href="https://packaging-dev.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
@@ -24,7 +25,7 @@ export default function IntroducingCitizen() {
             textDecoration: "underline",
           }}
         >
-          Find your Genus →
+          Find your <span className="genus-word">Genus</span> →
         </a>
       ]}
       

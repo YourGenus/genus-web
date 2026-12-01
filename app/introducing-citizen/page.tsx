@@ -16,7 +16,7 @@ export default function IntroducingCitizen() {
         <div style={{ width: '150px', height: '150px', borderRadius: '50%', background: "linear-gradient(90deg, #f7f7f7 0%, #e9e8e8 45%, #e1e0e0 100%)", margin: '2rem auto' }}></div>
 
         <p style={{ margin: "0 0 1rem", maxWidth: 760, color: "#3f455c", fontSize: "1.05rem", lineHeight: 1.6 }}>
-          Experience designed from first principles as the stable foundation of the Genus system.
+          Experience designed from first principles as the stable foundation of the <span className="genus-word">Genus</span> system.
         </p>
 
         <p style={{ margin: "0 0 1rem", maxWidth: 760, color: "#3f455c", fontSize: "1.05rem", lineHeight: 1.6 }}>
@@ -29,7 +29,7 @@ export default function IntroducingCitizen() {
         </p>
 
         <p style={{ margin: "0 0 1rem", maxWidth: 760, color: "#3f455c", fontSize: "1.05rem", lineHeight: 1.6 }}>
-          It's designed to endure, to adapt, and to feel right — today, tomorrow, and long after trends fade.
+          It&apos;s designed to endure, to adapt, and to feel right — today, tomorrow, and long after trends fade.
         </p>
 
         <p style={{ margin: "0 0 1rem", maxWidth: 760, color: "#3f455c", fontSize: "1.05rem", lineHeight: 1.6 }}>

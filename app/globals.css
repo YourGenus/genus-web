@@ -24,6 +24,11 @@ body {
   overflow-x: hidden;
 }
 
+.genus-word {
+  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
+  font-weight: 500;
+}
+
 a {
   color: inherit;
   text-decoration: underline;

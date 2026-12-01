@@ -57,6 +57,20 @@ export default function StoryPageLayout({
   intro,
   body,
 }: StoryPageLayoutProps) {
+  const renderWithGenusFont = (block: ReactNode): ReactNode => {
+    if (typeof block !== "string") {
+      return block;
+    }
+
+    return block.split(/(Genus)/g).map((text, index) =>
+      text === "Genus" ? (
+        <span className="genus-word" key={index}>Genus</span>
+      ) : (
+        text
+      ),
+    );
+  };
+
   return (
     <main style={styles.page}>
       <section style={styles.hero}>
@@ -67,7 +81,7 @@ export default function StoryPageLayout({
           <div style={styles.body}>
             {body.map((block, index) => (
               <div key={index} style={styles.bodyCopy}>
-                {block}
+                {renderWithGenusFont(block)}
               </div>
             ))}
           </div>
