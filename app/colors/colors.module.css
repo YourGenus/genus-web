@@ -1,0 +1,49 @@
+.page {
+  min-height: 100%;
+  background: #ffffff;
+}
+
+.palette {
+  display: grid;
+  width: min(1120px, 100%);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 5vw, 4rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 7vw, 5rem) 1.5rem;
+}
+
+.colorSection {
+  min-width: 0;
+}
+
+.swatch {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.details {
+  padding-top: 1.5rem;
+}
+
+.details h2 {
+  margin: 0 0 0.65rem;
+  color: #181a1b;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.description {
+  margin: 0;
+  color: #555b5e;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .palette {
+    max-width: 440px;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
