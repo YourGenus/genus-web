@@ -18,7 +18,7 @@ const colors = [
     description: "Power is in the movement.",
   },
   {
-    hex: "#16324f",
+    hex: "#123152",
     name: "Metropolitan",
     description: "In a constant flow.",
   },
