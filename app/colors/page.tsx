@@ -13,12 +13,12 @@ const colors = [
     description: "Simple confidence.",
   },
   {
-    hex: "#FF4F00",
+    hex: "#ff6810",
     name: "Athlete",
     description: "Power is in the movement.",
   },
   {
-    hex: "#115174",
+    hex: "#16324f",
     name: "Metropolitan",
     description: "In a constant flow.",
   },
