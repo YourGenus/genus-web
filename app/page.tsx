@@ -1,4 +1,5 @@
 import MailchimpForm from './components/MailchimpForm';
+import ColorPalette from './components/ColorPalette';
 
 export default function Home() {
   return (
@@ -15,12 +16,11 @@ export default function Home() {
         </div>
       </section>
 
+      <ColorPalette />
+
       <section className="section" style={{ marginTop: "3rem", borderTop: "1px solid var(--border)", paddingTop: "2rem" }}>
         <MailchimpForm />
       </section>
-
-      
-
     </main>
   );
 }
