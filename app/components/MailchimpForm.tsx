@@ -8,20 +8,14 @@ export default function MailchimpForm() {
   const [message, setMessage] = useState('')
 
   const handleFocus = (e: React.FocusEvent<HTMLInputElement>) => {
-    e.currentTarget.style.borderColor = '#4f5f84'
+    e.currentTarget.style.borderColor = 'var(--accent)'
     e.currentTarget.style.outline = 'none'
   }
 
   const handleBlur = (e: React.FocusEvent<HTMLInputElement>) => {
-    e.currentTarget.style.borderColor = '#d6dbe7'
+    e.currentTarget.style.borderColor = 'var(--border)'
   }
 
-  const handleBtnMouseEnter = (e: React.MouseEvent<HTMLButtonElement>) => {
-    e.currentTarget.style.backgroundColor = '#4f5f84'
-  }
-  const handleBtnMouseLeave = (e: React.MouseEvent<HTMLButtonElement>) => {
-    e.currentTarget.style.backgroundColor = '#1f2430'
-  }
   const handleBtnMouseDown = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.currentTarget.style.transform = 'scale(0.98)'
   }
@@ -49,9 +43,9 @@ export default function MailchimpForm() {
       setStatus('success')
       setMessage('Thanks — check your inbox!')
       setEmail('')
-    } catch (err: any) {
+    } catch (err: unknown) {
       setStatus('error')
-      setMessage(err?.message || 'Network error')
+      setMessage(err instanceof Error ? err.message : 'Network error')
     }
   }
 
@@ -65,23 +59,23 @@ export default function MailchimpForm() {
           style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}
         >
           <div id="mc_embed_signup_scroll">
-            <h2 style={{ margin: 0, fontSize: 'clamp(1.4rem, 3vw, 2rem)', color: '#1f2430', marginBottom: '0.5rem' }}>
+            <h2 className="heading-section" style={{ margin: 0, marginBottom: '0.5rem' }}>
               Sign up to get early access
             </h2>
-            <p style={{ margin: '0.5rem 0 0 0', color: '#5f6a85', fontSize: '1rem' }}>
-              Be the first to experience <span className="genus-word">Genus</span>
+            <p className="body-lead" style={{ margin: '0.5rem 0 0 0' }}>
+              Be the first to experience Genus
             </p>
           </div>
 
           <div className="mc-field-group" style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-end' }}>
             <div style={{ flex: 1 }}>
-              <label htmlFor="mce-EMAIL" style={{ display: 'block', marginBottom: '0.5rem', fontSize: '0.95rem', color: '#5f6a85', fontWeight: 500 }}>
+              <label className="ui-control" htmlFor="mce-EMAIL" style={{ display: 'block', marginBottom: '0.5rem', color: 'var(--muted)' }}>
                 Email Address
               </label>
               <input
                 type="email"
                 name="EMAIL"
-                className="required email"
+                className="required email ui-control"
                 id="mce-EMAIL"
                 required
                 placeholder="your@email.com"
@@ -90,12 +84,10 @@ export default function MailchimpForm() {
                 style={{
                   width: '100%',
                   padding: '0.875rem 1rem',
-                  fontSize: '1rem',
-                  border: '1px solid #d6dbe7',
+                  border: '1px solid var(--border)',
                   borderRadius: '8px',
-                  backgroundColor: '#ffffff',
-                  color: '#1f2430',
-                  fontFamily: 'inherit',
+                  backgroundColor: 'var(--surface)',
+                  color: 'var(--foreground)',
                   transition: 'border-color 0.2s ease',
                 }}
                 onFocus={handleFocus}
@@ -109,20 +101,15 @@ export default function MailchimpForm() {
               name="subscribe"
               id="mc-embedded-subscribe"
               disabled={status === 'loading'}
+              className="ui-control subscribe-button"
               style={{
                 padding: '0.875rem 2rem',
-                fontSize: '1rem',
-                fontWeight: 600,
-                color: '#ffffff',
-                backgroundColor: '#1f2430',
                 border: 'none',
                 borderRadius: '8px',
                 cursor: status === 'loading' ? 'wait' : 'pointer',
                 transition: 'background-color 0.2s ease, transform 0.1s ease',
                 whiteSpace: 'nowrap',
               }}
-              onMouseEnter={handleBtnMouseEnter}
-              onMouseLeave={handleBtnMouseLeave}
               onMouseDown={handleBtnMouseDown}
               onMouseUp={handleBtnMouseUp}
               aria-busy={status === 'loading'}
@@ -133,7 +120,7 @@ export default function MailchimpForm() {
 
           <div id="mce-responses" className="clear">
             {message && (
-              <div style={{ fontSize: '0.95rem', color: status === 'error' ? '#d32f2f' : '#388e3c' }}>{message}</div>
+              <div className={`form-message ${status === 'error' ? 'is-error' : 'is-success'}`}>{message}</div>
             )}
           </div>
 
