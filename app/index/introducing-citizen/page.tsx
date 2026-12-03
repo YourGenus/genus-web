@@ -16,16 +16,9 @@ export default function IntroducingCitizen() {
           href="https://packaging-dev.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
-          style={{
-            display: "inline-block",
-            marginTop: "1rem",
-            fontSize: "1rem",
-            fontWeight: 500,
-            color: "#000",
-            textDecoration: "underline",
-          }}
+          style={{ display: "inline-block", marginTop: "1rem", color: "var(--foreground)" }}
         >
-          Find your <span className="genus-word">Genus</span> →
+          Find your Genus →
         </a>
       ]}
       
