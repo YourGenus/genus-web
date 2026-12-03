@@ -5,11 +5,11 @@
   --background-soft: #f4f5f9;
   --surface: #ffffff;
   --surface-2: #f4f5f9;
-  --foreground: #0a0a0a;
+  --foreground: #111312;
   --muted: #6e6e73;
-  --border: #d6dbe7;
+  --border: #e0e0e0;
   --accent: #4f5f84;
-  --control-background: #0a0a0a;
+  --control-background: #111312;
   --control-foreground: #ffffff;
   --font-body-size: clamp(15px, calc(14.645px + 0.0941vw), 16px);
   --font-lead-size: clamp(17px, calc(16.296px + 0.1878vw), 19px);
@@ -28,9 +28,6 @@
     --surface-2: #1c1c1e;
     --foreground: #ffffff;
     --muted: #a1a1a6;
-    --border: #38383a;
-    --control-background: #ffffff;
-    --control-foreground: #0a0a0a;
   }
 }
 
@@ -106,6 +103,7 @@ p {
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.02em;
+  color: var(--foreground);
 }
 
 .display-hero {
@@ -217,7 +215,7 @@ a {
 }
 
 .subscribe-button:hover {
-  background: var(--accent);
+  background: #111312;
   color: #ffffff;
 }
 
