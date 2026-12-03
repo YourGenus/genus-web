@@ -7,7 +7,7 @@
   --surface-2: #f4f5f9;
   --foreground: #111312;
   --muted: #6e6e73;
-  --border: #d6dbe7;
+  --border: #e0e0e0;
   --accent: #4f5f84;
   --control-background: #111312;
   --control-foreground: #ffffff;
@@ -28,7 +28,6 @@
     --surface-2: #1c1c1e;
     --foreground: #ffffff;
     --muted: #a1a1a6;
-    --border: #38383a;
   }
 }
 
